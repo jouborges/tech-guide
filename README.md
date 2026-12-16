@@ -30,7 +30,7 @@ O foco não é apenas aprender ferramentas, mas compreender os problemas e desen
 
 | Projeto | Objetivo | Status |
 |---|---|---|
-| Fraud Analytics | Investigar padrões e possíveis fraudes em transações financeiras | 🟡 Em desenvolvimento |
+| [Fraud Analytics](./fraud-analytics/) | Investigar padrões e possíveis fraudes em transações financeiras | 🟡 Em desenvolvimento |
 | Customer Intelligence | Analisar comportamento e segmentação de clientes | ⚪ Planejado |
 | Data Engineering Lab | Construir processos de coleta, transformação e organização de dados | ⚪ Planejado |
 | Demand Forecasting | Desenvolver modelos de previsão de demanda | ⚪ Planejado |
