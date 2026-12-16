@@ -35,6 +35,11 @@ O foco não é apenas aprender ferramentas, mas compreender os problemas e desen
 | Data Engineering Lab | Construir processos de coleta, transformação e organização de dados | ⚪ Planejado |
 | Demand Forecasting | Desenvolver modelos de previsão de demanda | ⚪ Planejado |
 
+### Fraud Analytics — Acesso rápido
+
+[![Dashboard](https://img.shields.io/badge/Acessar_Dashboard-238636?style=for-the-badge&logo=githubpages&logoColor=white)](https://jouborges.github.io/tech-guide/)
+[![Documentação](https://img.shields.io/badge/Código_e_Documentação-30363D?style=for-the-badge&logo=github&logoColor=white)](./fraud-analytics/README.md)
+
 ## 🔎 Metodologia
 
 Cada projeto será desenvolvido em etapas:
